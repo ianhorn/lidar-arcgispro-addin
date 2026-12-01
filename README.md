@@ -1,12 +1,13 @@
 # StacLidar Add-in
 
 [![Downloads](https://img.shields.io/github/downloads/ianhorn/lidar-arcgispro-addin/total.svg)](https://github.com/ianhorn/lidar-arcgispro-addin/releases)
+[![Docs](https://img.shields.io/badge/docs-GitHub%20Pages-blue)](https://ianhorn.github.io/lidar-arcgispro-addin/)
 
 An ArcGIS Pro add-in built with the ArcGIS Pro SDK for .NET.
 
 ## Documentation
 
-Published at **https://ianhorn.github.io/lidar-arcgispro-addin/**, built with
+Published at **[https://ianhorn.github.io/lidar-arcgispro-addin/](https://ianhorn.github.io/lidar-arcgispro-addin/)**, built with
 [MkDocs](https://www.mkdocs.org/) and the [Material theme](https://squidfunk.github.io/mkdocs-material/).
 
 Markdown source lives in [`docs-src/`](docs-src/index.md). A GitHub Actions workflow
