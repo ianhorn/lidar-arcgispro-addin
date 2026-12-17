@@ -141,7 +141,7 @@ namespace StaclidarAddin.Services
         /// <summary>Default STAC search item limit, and what the dock pane's "Search limit" field
         /// starts at -- see <see cref="SearchTilesAsync"/> for how a search that hits it is
         /// reported back as (possibly) truncated.</summary>
-        public const int DefaultSearchLimit = 200;
+        public const int DefaultSearchLimit = 1000;
 
         /// <summary>One API source plus which of its collections to search -- the built-in KyFromAbove
         /// source always searches its known laz-phase1/2/3 collections; another source would

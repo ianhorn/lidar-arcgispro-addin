@@ -17,7 +17,7 @@ whether you've clicked this first.
 
 ### Search limit
 
-Each search is capped at 200 tiles by default. If a search comes back with exactly that many, a
+Each search is capped at 1000 tiles by default. If a search comes back with exactly that many, a
 **Search limit** field appears below the status text -- raise it and click **Search Catalog** again
 to search past the default cap. **Run** and **Export Script** pick up whatever limit is currently
 set, so if you needed to raise it to see your full coverage, raise it before running or exporting

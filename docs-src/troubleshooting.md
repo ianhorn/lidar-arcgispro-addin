@@ -14,7 +14,7 @@
 The STAC search returned zero matching tiles. Try a different collection, or confirm the AOI is
 actually within the chosen catalog's LiDAR coverage.
 
-## Search Catalog seems to stop at 200 tiles
+## Search Catalog seems to stop at 1000 tiles
 
 That's the default search limit, not a bug -- see [Search limit](clip-and-run.md#search-limit). A
 **Search limit** field appears once a search hits it; raise it and search again, and raise it

@@ -52,7 +52,7 @@ namespace StaclidarAddin.Stac
         /// Search for items intersecting a GeoJSON geometry (lon/lat, CRS84), via POST /search.
         /// </summary>
         public async Task<StacItemCollection> SearchIntersectsAsync(string intersectsGeoJson,
-            IReadOnlyCollection<string> collections = null, int limit = 200, CancellationToken ct = default)
+            IReadOnlyCollection<string> collections = null, int limit = 1000, CancellationToken ct = default)
         {
             using var ms = new MemoryStream();
             using (var writer = new Utf8JsonWriter(ms))
